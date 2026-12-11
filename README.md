@@ -43,7 +43,7 @@ python fudeoh_xml_converter.py --input 住所録.csv --output contacts.xml
 
 ### ウェブポ用CSV
 
-ウェブポが取り込めるCSVの列名は、[ウェブポのヘルプ「住所録の取り込み（その他のソフト）」](https://webpo.jp/help/creation/destination/address/export.html#etc)に載っています。
+ウェブポが取り込めるCSVの列名は、[ウェブポのヘルプ「住所の書き出し方法」の「それ以外の年賀状作成ソフト、住所録ソフトから住所を書き出す手順」](https://webpo.jp/help/creation/destination/address/export.html#etc)に載っています。
 
 筆王のCSVとウェブポのCSVは列の分け方が違うため、列名を付け替えるだけでなく、次の変換をしています。
 
