@@ -43,6 +43,8 @@ python fudeoh_xml_converter.py --input 住所録.csv --output contacts.xml
 
 ### ウェブポ用CSV
 
+ウェブポが取り込めるCSVの列名は、[ウェブポのヘルプ「住所録の取り込み（その他のソフト）」](https://webpo.jp/help/creation/destination/address/export.html#etc)に載っています。
+
 筆王のCSVとウェブポのCSVは列の分け方が違うため、列名を付け替えるだけでなく、次の変換をしています。
 
 | ウェブポの列 | 筆王の列 | 変換 |
@@ -63,7 +65,7 @@ python fudeoh_xml_converter.py --input 住所録.csv --output contacts.xml
 
 ### ContactXML
 
-[ContactXML 仕様書 Version 1.1a](http://xmlconsortium.org/wg/contact/data/ContactXML_01_01a.pdf)（XMLコンソーシアム、2003年3月12日）に沿って出力します。仕様書は現在、配布元サイトからは入手できなくなっています。
+ContactXML 仕様書 Version 1.1a（XMLコンソーシアム、2003年3月12日）に沿って出力します。仕様書は配布元サイトでの公開が終了しているため、[Internet Archive に保存された写し](https://web.archive.org/web/2010/http://xmlconsortium.org/wg/contact/data/ContactXML_01_01a.pdf)を参照してください。
 
 - 氏名：`PersonName`（読み仮名は仕様どおり全角カタカナ）
 - 住所：`AddressLine` で都道府県・市区町村・町名・番地・建物名に分けて出力し、`FullAddress` も併記。郵便番号は `123-4567` 形式、英数字は半角に寄せます
@@ -85,7 +87,6 @@ python fudeoh_xml_converter.py --input 住所録.csv --output contacts.xml
 | `fudeoh_to_webpo.py` | 筆王CSV → ウェブポ用CSV |
 | `fudeoh_xml_converter.py` | 筆王CSV → ContactXML 1.1a |
 | `fudeoh_common.py` | 共通処理（CSVの読み込み、氏名・ふりがな・住所・連名の分解） |
-| `webpo_format.txt` | ウェブポの取り込みCSVの列名一覧 |
 
 ## 個人情報の取り扱い
 
